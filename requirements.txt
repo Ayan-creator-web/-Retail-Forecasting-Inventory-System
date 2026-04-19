@@ -1,0 +1,27 @@
+# ============================================================
+#  Retail Sales Forecasting & Inventory Optimization System
+#  requirements.txt
+#  Install: pip install -r requirements.txt
+# ============================================================
+
+# Core data
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Statistics / Inventory math
+scipy>=1.11.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.17.0
+
+# Dashboard
+streamlit>=1.28.0
+
+# Optional: Prophet forecasting (uncomment if needed)
+# prophet>=1.1.5

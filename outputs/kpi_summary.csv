@@ -1,0 +1,2 @@
+total_revenue_inr,total_units_sold,avg_daily_revenue_inr,gross_margin_pct,avg_order_value_inr,fill_rate_pct,stockout_rate_pct,skus_order_now,skus_low_stock,skus_safe,inventory_turnover,avg_days_of_stock,total_holding_cost_inr,promo_demand_lift_x
+3153758512.0,3820843,4320217.0,31.1,1440072.0,100.0,43.8,21,27,0,5461.45,3.3,1911079.0,1.58
